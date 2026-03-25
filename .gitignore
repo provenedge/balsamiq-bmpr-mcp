@@ -1,0 +1,5 @@
+node_modules/
+dist/
+*.bmpr
+!test/fixtures/*.bmpr
+.DS_Store

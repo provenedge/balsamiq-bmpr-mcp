@@ -1,0 +1,42 @@
+{
+  "name": "balsamiq-bmpr-mcp",
+  "version": "0.1.0",
+  "description": "Local MCP server for reading Balsamiq .bmpr wireframe files",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "balsamiq-bmpr-mcp": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "create-fixtures": "tsx test/create-fixtures.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "balsamiq",
+    "wireframe",
+    "model-context-protocol"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=20"
+  },
+  "files": [
+    "dist"
+  ],
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.1",
+    "sql.js": "^1.14.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.3",
+    "@types/sql.js": "^1.4.10",
+    "tsx": "^4.19.4",
+    "typescript": "^5.8.3",
+    "vitest": "^3.1.1"
+  }
+}
